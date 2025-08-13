@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "demo",
+      "password": "demo123",
+      "email": "demo@example.com",
+      "createdAt": "2025-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "1754031627654",
+      "username": "admin",
+      "email": "praveenpk2027@gmail.com",
+      "password": "1234567",
+      "createdAt": "2025-08-01T07:00:27.654Z"
+    },
+    {
+      "id": "1754031958790",
+      "username": "ajay",
+      "email": "ajay@gmail.com",
+      "password": "1234567",
+      "createdAt": "2025-08-01T07:05:58.790Z"
+    },
+    {
+      "id": "1754043315557",
+      "username": "praveen",
+      "email": "pk@gmail.com",
+      "password": "1234567",
+      "createdAt": "2025-08-01T10:15:15.557Z"
+    }
+  ],
+  "urls": [
+    {
+      "id": "lmtmev",
+      "orginalUrl": "https://www.google.com/search?q=ind+vs+eng&oq=&gs_lcrp=EgZjaHJvbWUqCQgAECMYJxjqAjIJCAAQIxgnGOoCMgkIARAjGCcY6gIyCQgCECMYJxjqAjIJCAMQIxgnGOoCMgkIBBAjGCcY6gIyCQgFECMYJxjqAjIJCAYQIxgnGOoCMgwIBxAuGCcY6gIY5QTSAQszMTg2MjI3ajBqN6gCCLACAfEFPO98t4Qe63jxBTzvfLeEHut4&sourceid=chrome&ie=UTF-8",
+      "shortCode": "lmtmev",
+      "createAt": "2025-07-29T05:35:20.369Z"
+    },
+    {
+      "id": "snxhim",
+      "orginalUrl": "https://app.bitly.com/Bp7g6YLXTM4/links",
+      "shortCode": "snxhim",
+      "createAt": "2025-07-29T10:30:21.274Z"
+    },
+    {
+      "id": "tcx6lv",
+      "orginalUrl": "https://www.npmjs.com/package/qrcode.react",
+      "shortCode": "tcx6lv",
+      "createAt": "2025-07-30T12:03:18.003Z"
+    },
+    {
+      "id": "2nri3r",
+      "orginalUrl": "https://fontawesome.com/search?q=setting&o=r",
+      "shortCode": "2nri3r",
+      "createAt": "2025-07-30T12:27:26.064Z"
+    },
+    {
+      "id": "5682es",
+      "orginalUrl": "https://www.youtube.com/watch?v=mznA3CIBmhY",
+      "shortCode": "5682es",
+      "createAt": "2025-07-30T12:50:12.078Z"
+    },
+    {
+      "id": "r0sega",
+      "orginalUrl": "https://www.google.com",
+      "shortCode": "r0sega",
+      "createAt": "2025-07-30T12:53:24.929Z"
+    },
+    {
+      "id": "gaqp7s",
+      "orginalUrl": "https://www.google.com/search?q=ind+vs+eng&oq=&gs_lcrp=EgZjaHJvbWUqCQgAEEUYOxjCAzIJCAAQRRg7GMIDMgkIARBFGDsYwgMyCQgCEEUYOxjCAzIJCAMQRRg7GMIDMgkIBBBFGDsYwgMyCQgFEEUYOxjCAzIJCAYQRRg7GMIDMgkIBxBFGDsYwgPSAQ0yNTk2Mzc2NTJqMGo3qAIIsAIB8QU3eXdego24LA&sourceid=chrome&ie=UTF-8",
+      "shortCode": "gaqp7s",
+      "createAt": "2025-08-01T05:07:05.390Z"
+    },
+    {
+      "id": "cn9uyk",
+      "orginalUrl": "https://www.google.com/search?q=ind+vs+eng&oq=&gs_lcrp=EgZjaHJvbWUqCQgAEEUYOxjCAzIJCAAQRRg7GMIDMgkIARBFGDsYwgMyCQgCEEUYOxjCAzIJCAMQRRg7GMIDMgkIBBBFGDsYwgMyCQgFEEUYOxjCAzIJCAYQRRg7GMIDMgkIBxBFGDsYwgPSAQ0yNTk2Mzc2NTJqMGo3qAIIsAIB8QU3eXdego24LA&sourceid=chrome&ie=UTF-8",
+      "shortCode": "cn9uyk",
+      "createAt": "2025-08-01T05:07:10.730Z"
+    },
+    {
+      "id": "9gd8sp",
+      "orginalUrl": "https://www.youtube.com/watch?v=eK1TAlNqrHQ&list=RDeK1TAlNqrHQ&start_radio=1",
+      "shortCode": "9gd8sp",
+      "createAt": "2025-08-01T07:01:11.433Z"
+    },
+    {
+      "id": "62f1ak",
+      "orginalUrl": "https://www.youtube.com/watch?v=eK1TAlNqrHQ&list=RDeK1TAlNqrHQ&start_radio=1",
+      "shortCode": "62f1ak",
+      "createAt": "2025-08-01T07:01:16.090Z"
+    }
+  ]
+}
